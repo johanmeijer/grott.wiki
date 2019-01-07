@@ -34,7 +34,7 @@ By default te grott service is sending the messages to the standard jounal syste
 
 you can read the actual system journal by:
 
-- journalctl                    (displays actual jounal file in total)
+- journalctl                    (displays actual journal file in total)
 
 or 
 
