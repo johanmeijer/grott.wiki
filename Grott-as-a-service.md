@@ -1,33 +1,34 @@
 To enable continous Grott monitoring Grott can be runned as a standard linux service (deamon). 
 
-How to setup Grott as service with auto startup after boot 
+## How to setup Grott as service with auto startup after boot 
 
 - copy grott.service in etc/systemd/system
 
-Enable service
+### Enable service
 - sudo systemctl enable grott
 
-Start Service
+### Start Service
 - sudo systemctl start  grott
 
 or 
 
 - sudo service grott start
 
-Stop Service
+### Stop Service
 - sudo systemctl stop  grott
 
 or 
 
 - sudo service grott stop
 
-Show status of the service: 
+### Show status of the service: 
 - sudo systemctl status grott
 
 or 
 
 - sudo service grott status
 
+### Journalctl 
 By default te grott service is sending the messages to the standard jounal system (syslog). -v option is specified for more information. 
 
 you can read the actual system journal by:
