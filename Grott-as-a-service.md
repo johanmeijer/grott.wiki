@@ -1,7 +1,8 @@
-To enable continous Grott monitoring Grott can be runned as a standard linux service (deamon). 
-
 ## How to setup Grott as service with auto startup after boot 
 
+To enable continous Grott monitoring Grott can be runned as a standard linux service (deamon). 
+
+### Add grott.service 
 - copy grott.service in etc/systemd/system
 
 ### Enable service
