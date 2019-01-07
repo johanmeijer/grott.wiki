@@ -9,17 +9,23 @@ Enable service
 
 Start Service
 - sudo systemctl start  grott
+
 or 
+
 - sudo service grott start
 
 Stop Service
 - sudo systemctl stop  grott
+
 or 
+
 - sudo service grott stop
 
 Show status of the service: 
 - sudo systemctl status grott
+
 or 
+
 - sudo service grott status
 
 By default te grott service is sending the messages to the standard jounal system (syslog). -v option is specified for more information. 
@@ -27,5 +33,7 @@ By default te grott service is sending the messages to the standard jounal syste
 you can read the actual system journal by:
 
 - journalctl                    (displays actual jounal file in total)
+
 or 
+
 - journalctl -u grott           (displays only the grott messages)
