@@ -21,7 +21,7 @@ The default grott.ini:
 <dd>Growatt server default port</dd>                              
 <dt>[MQTT]</dt>
 <dt>ip = 192.168.0.100</dt>
-<dd>MQTT server IP address. Use local or do not specify if MQTT server runs local</dd>
+<dd>MQTT server IP address. Use localhost or do not specify if MQTT server runs local</dd>
 <dt>port = 1883</dt>
 <dd>MQTT server poort</dd>
 <dt>topic= energy/growatt</dt>
