@@ -11,9 +11,9 @@ The default grott.ini:
 <dt>minrecl = 100</dt>
 <dd>Internal setting (do not change) do not try to decrypt smaller ip packets</dd>
 <dt>compat = False</dt>
-<dd>compat = yes to support older Wifi modules (not tested yet)</dd>
-<dt>valueoffset = 4</dt>
-<dd>Additional setting to support older wifi modules and protocols (not tested yet)</dd>
+<dd>compat = yes to support older Wifi modules inverter types or after record change by Growatt</dd>
+<dt>valueoffset = 26</dt>
+<dd>Additional setting to support older wifi modules and protocols inverter types or after record change by Growatt </dd>
 <dt>[Growatt]</dt>
 <dt>ip = 47.91.67.66</dt>
 <dd>Growatt server Ip address. server.growatt.com</dd>
