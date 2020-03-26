@@ -10,8 +10,8 @@ The default grott.ini:
 <dd>Decrypt = true if Growatt IP messages are encrypted (default for new WIFI modules)</dd>
 <dt>minrecl = 100</dt>
 <dd>Internal setting (do not change) do not try to decrypt smaller ip packets</dd>
-<dt>compat = False</dt>
-<dd>compat = yes to support older Wifi modules inverter types or after record change by Growatt</dd>
+<dt>compat = True</dt>
+<dd>compat =  True to support older Wifi modules inverter types or after record change by Growatt</dd>
 <dt>valueoffset = 26</dt>
 <dd>Additional setting to support older wifi modules and protocols inverter types or after record change by Growatt </dd>
 <dt>[Growatt]</dt>
