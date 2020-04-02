@@ -5,6 +5,9 @@ The Grott growatt monitor is based on rerouting the network connection from the 
 ![Network ](https://github.com/johanmeijer/grott/blob/master/network.png)
 The inverter normally sends it messages to port 5279 on the growatt server on the internet. During the installation of the Shine wifi module or afterwards via the growatt dialogue on the internet the inverter is configured to send it's data to the linux server. Via port forwading the linux server will sent the data to the Growatt server. 
 ### The port forwarding commands on the linux server (Raspberry PI): 
+* Enable ipforwarding in the unix: echo 1 > /proc/sys/net/ipv4/ip_forward
+
+* Make sure that IP forwarding works after reboot : edit /etc/sysctl.conf and change the line that says net.ipv4.ip_forward = 0 to net.ipv4.ip_forward = 1
 * sudo iptables -t nat -A PREROUTING -p tcp --dport 5279 -j DNAT --to-destination 47.91.67.66:5279
 * sudo iptables -t nat -A POSTROUTING -j MASQUERADE
 ##### Always check if the Growatt Server ip is still: 47.91.67.66:5279
