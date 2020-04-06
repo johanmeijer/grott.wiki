@@ -31,17 +31,27 @@ usage: grott [-h] [-v] [--version] [-c [config file]] [-o [output file]] [-nm]
              [-t]
 
 optional arguments:
-  -h, --help        show this help message and exit
-  -v, --verbose     set verbose
-  --version         show program's version number and exit
-  -c [config file]  set config file if not specified config file is grott.ini
-  -o [output file]  set output file, if not specified output is stdout
-  -nm, --nomqtt     disable mqtt send
-  -t, --trace       enable trace, use in addition to verbose option
+<br>
+    -h,--help,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;show this help message and exit
+<br>
+    -v,--verbose,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;set verbose
+<br>
+    --version,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;show program's version number and exit
+<br>
+    -c [config file], &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;set config file if not specified config file is grott.ini
+<br>
+    -o [output file],&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;set output file, if not specified output is stdout
+<br>
+    -nm, --nomqtt,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;disable mqtt send
+<br>
+    -t, --trace,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;enable trace, use in addition to verbose option
 
--t, --trace option (always use together with -v option) gives full tcpip trace information
--c [config file] enables running with an other config file then default grott.ini
--o [output file] will write the grott messages to an output file. 
--nm, --nomqtt disable sending of MQTT messages 
+  -t, --trace option (always use together with -v option) gives full tcpip trace information
+<br>
+  -c [config file] enables running with an other config file (default grott.ini)
+<br>
+  -o [output file] will write the grott messages to an output file. 
+<br>
+  -nm, --nomqtt disable sending of MQTT messages 
 
 
