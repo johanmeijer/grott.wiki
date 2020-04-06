@@ -1,6 +1,10 @@
 ## This is an example of the MQTT message JSON payload: 
 
 {"time": "2020-04-06T13:42:18", "device": "QMB#######", "values": {"pvenergytoday": 100, "pv2voltage": 0, "pvtemperature": 367, "pvpowerout": 11420, "pvipmtemperature": 0, "pvpowerin": 12021, "pvfrequentie": 4999, "pv1current": 59, "pvgridvoltage": 2382, "pv2current": 0, "pvstatus": 1, "pvenergytotal": 25278, "pv1watt": 12021, "pv2watt": 0, "pv1voltage": 2001}}
+### Time:
+* Time jso message sent (GMT)
+### Device
+* Growatt inverter id 
 
 ### Values: 
 #### device
