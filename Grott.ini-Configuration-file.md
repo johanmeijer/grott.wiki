@@ -25,12 +25,25 @@ The default grott.ini:
 <dt>port = 1883</dt>
 <dd>MQTT server poort</dd>
 <dt>topic= energy/growatt</dt>
-<dd>MQTT message topic used to publish</dd>
+<dd>MQTT message topic used to publish, (default energy/growatt)</dd>
+<dt>auth = False</dt>
+<dd>False or True, disable / enable MQTT authentication (default disabled)</dd>
+<dt>user = grott<dt>
+<dd>MQTT user (default grott)</dd>
+<dt>password = growatt2020</dt>
+<dd>MQTT password (default growatt2020) 
 </dl>
 
 Please use grott.ini (without comments) as basis config file. 
 
 In principal the grott.ini only needs the generic section with an invertid specified. 
+
+***
+**Be aware:** since March 2020 offset has been changed for some inverters. 
+<br>
+Add compat = True, offset = 26 to support this change!
+***
+
 ADD/ Change Growatt server section only as the server has changed (to be annouced by Growatt) 
 Not defining the MQTT section will sent messages the local MQTT server implementation. 
 
