@@ -19,7 +19,7 @@ Via the menu on the Growatt server the traget IP address can be set:
 ![Growatt server menu](https://github.com/johanmeijer/grott/blob/master/growatt_menu.png)
 
 #####key is datalog+date
-##### for more information see: https://www.pvo-int.com/wp-content/uploads/2018/07/Troubleshooting-Guide-for-Growatt-Monitoring-devices.pdf  
+##### for more information see: https://www.pvo-int.com/wp-content/uploads/2019/03/Troubleshooting-Guide-for-Growatt-Monitoring-devices.pdf 
 ### Set server IP  via Wifi Configuration of the growatt shine wifi module.
 You can set the growatt server or ip address in the advanced configuration menu at initial setup of after a reset of the wifi module. 
 ![Advanced Wifi settings menu](https://github.com/johanmeijer/grott/blob/master/wifi_advanced.png)
