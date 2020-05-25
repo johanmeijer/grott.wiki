@@ -6,10 +6,14 @@ The default grott.ini:
 <dt>[Generic]</dt>
 <dt>inverterid = ABC1234567</dt>
 <dd>Specify inverter id to be monitored</dd>
+<dt>mode = sniff</dt>
+<dd>specify network mode of Grott (sniff or proxy), default = sniff (to be compatble with Version 1.x</dd>
+<dt>port = 5279</dt>
+<dd>Port Grott is listening in proxy mode, default = 5279</dd>
 <dt>decrypt = True</dt>
 <dd>Decrypt = true if Growatt IP messages are encrypted (default for new WIFI modules)</dd>
 <dt>minrecl = 100</dt>
-<dd>Internal setting (do not change) do not try to decrypt smaller ip packets</dd>
+<dd>Internal setting (do not change). Grott will not try to decrypt smaller ip packets</dd>
 <dt>compat = True</dt>
 <dd>compat =  True to support older Wifi modules inverter types or after record change by Growatt. If not used specify compat = False</dd>
 <dt>valueoffset = 26</dt>
@@ -46,5 +50,3 @@ Add compat = True, offset = 26 to support this change!
 
 ADD/ Change Growatt server section only as the server has changed (to be annouced by Growatt) 
 Not defining the MQTT section will sent messages the local MQTT server implementation. 
-
-The Grott monitor is tested with a Growatt 1500-S inverter with a ShineWIFI-S wifi device
