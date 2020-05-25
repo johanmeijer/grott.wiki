@@ -1,6 +1,6 @@
 ## Welcome to the Grott wiki!
 
-### Grott:"The Growatt inverter monitor
+### Grott: The Growatt inverter monitor
 
 !!!! new in version 2.x : proxy mode. This mode does not require IP forwarding !!!
 
