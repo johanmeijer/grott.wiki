@@ -59,6 +59,10 @@ grottconf.py
 grottdata.py
 grottproxy.py
 grottsniffer.py
-The Grott monitor is tested with a Growatt 1500-s inverter with a ShineWIFI-S wifi devic, a Growatt 3000-s with Shinelan and a Growatt 2500-MTL-S.
+The Grott monitor is tested with
++ 1500-s (ShineWIFI)
++ 3000-s  (Shinelan)
++ 2500-MTL-S
++ 4200-MTL-S (Shinelan)
 
 Version History: see Version_history.txt file.
