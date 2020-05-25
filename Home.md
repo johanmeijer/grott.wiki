@@ -53,16 +53,17 @@ Be aware the assumption is that Grott is installed in /home/pi/growatt. grott.se
 
 The following modules are needed the use Grott:
 
-grott.py
-grott.ini
-grottconf.py
-grottdata.py
-grottproxy.py
-grottsniffer.py
-The Grott monitor is tested with
-+ 1500-s (ShineWIFI)
-+ 3000-s  (Shinelan)
-+ 2500-MTL-S
+- grott.py
+- grott.ini
+- grottconf.py
+- grottdata.py
+- grottproxy.py
+- grottsniffer.py
+ 
+The Grott monitor is tested on Raspian (RPI) and Ubuntu, with
++ 1500-S (ShineWiFi)
++ 3000-S  (Shinelan)
++ 2500-MTL-S (ShineWiFi)
 + 4200-MTL-S (Shinelan)
 
 Version History: see Version_history.txt file.
