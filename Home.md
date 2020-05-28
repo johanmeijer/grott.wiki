@@ -60,7 +60,7 @@ The following modules are needed the use Grott:
 - grottproxy.py
 - grottsniffer.py
  
-The Grott monitor is tested on Raspian (RPI) and Ubuntu, with
+The Grott monitor is tested on Raspian (RPI, Ubuntu and Windows 10 (only proxy mode), with
 + 1500-S (ShineWiFi)
 + 3000-S  (Shinelan)
 + 2500-MTL-S (ShineWiFi)
