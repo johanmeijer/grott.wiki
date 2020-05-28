@@ -66,6 +66,6 @@ The Grott monitor is tested on Raspian (Raspberry PI) and Ubuntu, with
 + 2500-MTL-S (ShineWiFi)
 + 4200-MTL-S (Shinelan)
 
-It is also runs on Windows 10 (in proxy mode only). 
+Grott also runs on Windows 10 (in proxy mode only).
 
 Version History: see Version_history.txt file.
