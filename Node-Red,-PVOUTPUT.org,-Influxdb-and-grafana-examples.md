@@ -12,7 +12,7 @@ In basis you only need pvenergytoday(day total) and pvpowerout(actual power gene
 
 If you have the information available you can enrich this information with temperature, voltage, energy used today from the grid and actual enrgy used. You can send this to PVOUTPUT.ORG in one message or multiple messages. Pvoutput will combine messages within the same timeframe. 
 
-![Nodered flow](https://github.com/johanmeijer/grott/blob/master/nodered.png) 
+![Nodered flow](https://github.com/johanmeijer/grott/blob/master/wiki/nodered.png) 
 
 An example is available in: grott_pvoutput.json. This can be used in nodered via the import function.
 It is assumed that nodered and mqtt (Mosquitto) are running at the same device (localhost in MQTT connection). You have to apply your Pvoutput API key and systemid.  
@@ -23,6 +23,6 @@ It is assumed that nodered and mqtt (Mosquitto) are running at the same device (
 Pictures of some nodered and grafana dashboards: 
 
 
-![Nodered dashboard](https://github.com/johanmeijer/grott/blob/master/noered-dashboard.png)
-![Grafana dashboard](https://github.com/johanmeijer/grott/blob/master/Grafana%20dashboard.png)
+![Nodered dashboard](https://github.com/johanmeijer/grott/blob/master/wiki/noered-dashboard.png)
+![Grafana dashboard](https://github.com/johanmeijer/grott/blob/master/wiki/Grafana%20dashboard.png)
 
