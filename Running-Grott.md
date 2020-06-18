@@ -29,5 +29,5 @@ Help on is available via the -h --help command line option.
 
 Help output: 
 <br>
-![](https://github.com/johanmeijer/grott/blob/master/grotthelp.png)
+![](https://github.com/johanmeijer/grott/blob/master/wiki/grotthelp.png)
 
