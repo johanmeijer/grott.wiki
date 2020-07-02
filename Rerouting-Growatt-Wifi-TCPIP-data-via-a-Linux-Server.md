@@ -13,7 +13,7 @@ In proxy mode Grott will forward the data to the Growatt server. In sniff mode y
 Via the menu on the Growatt server the traget IP address can be set: 
 ![Growatt server menu](https://github.com/johanmeijer/grott/blob/master/wiki/growatt_menu.png)
 
-#####key is datalog+date
+##### Key is growatt+date e.g.: growatt20200702 (formaly datalog+date)
 ##### for more information see: https://www.pvo-int.com/wp-content/uploads/2019/03/Troubleshooting-Guide-for-Growatt-Monitoring-devices.pdf. Be aware dialoques (screens) has been changed!
 
 ***
