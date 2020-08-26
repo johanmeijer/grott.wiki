@@ -1,5 +1,5 @@
 ## grott.ini  
-The configuration file is defined in 4 sections. A general section, one for specifing the growatt server details,  one for specifing the MQTT broker information and one for the pvoutput settings. 
+The configuration file is defined in 4 sections. A general section, one for specifing the growatt server details,  one for specifing the MQTT broker information and one for the PVOutput.org settings. 
 
 With version 2.1.1 automatic protocol detection is introduced and the known inverters are recognized automatically. Thee .ini settings can be very limited. 
 
