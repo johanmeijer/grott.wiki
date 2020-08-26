@@ -23,7 +23,7 @@ You can set the growatt server or ip address in the advanced configuration menu 
 ![Advanced Wifi settings menu](https://github.com/johanmeijer/grott/blob/master/wiki/wifi_advanced.png)
 
 ***
-
+## For sniffer mode (Linux only!!!!!)  
 ### The port forwarding commands on the linux server (Raspberry PI): 
 * Enable ipforwarding in the unix: echo 1 > /proc/sys/net/ipv4/ip_forward
 
