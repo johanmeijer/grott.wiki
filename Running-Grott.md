@@ -3,6 +3,8 @@ To use the grott monitor it is necessary to reroute the data from the Growatt in
 Grott is written in python (Python3) and use MQTT for sending out (json) messages. 
 To use MQTT python paho-mqtt (https://www.eclipse.org/paho/clients/python/docs/) is needed. Install this first: 
 - sudo pip3 install paho-mqtt
+From 2.1.2 and direct send to pvoutput.org enabled 
+- sudo pip3 install requests
 
 MQTT message are sent to a mqtt broker. I use mosquitto (https://mosquitto.org/) that is installed at the same Raspberry PI were Grott is running.  
 
