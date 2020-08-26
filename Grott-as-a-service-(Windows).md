@@ -16,4 +16,4 @@ Runs under Windows 10 build 2004
 1. remove grott service (if not wanted anymore) nssm remove Grott
 
 Examples: 
-(https://github.com/johanmeijer/grott/blob/master/wiki/winservice.png)
+![Define and control Windows Service ](https://github.com/johanmeijer/grott/blob/master/wiki/winservice.png)
