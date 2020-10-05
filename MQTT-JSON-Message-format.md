@@ -1,10 +1,14 @@
 ## This is an example of the MQTT message JSON payload: 
 
-{"time": "2020-04-06T13:42:18", "device": "QMB#######", "values": {"pvenergytoday": 100, "pv2voltage": 0, "pvtemperature": 367, "pvpowerout": 11420, "pvipmtemperature": 0, "pvpowerin": 12021, "pvfrequentie": 4999, "pv1current": 59, "pvgridvoltage": 2382, "pv2current": 0, "pvstatus": 1, "pvenergytotal": 25278, "pv1watt": 12021, "pv2watt": 0, "pv1voltage": 2001}}
+{"device": "QMB2823261", "time": "2020-10-05T18:48:19", "buffered": "no","values": {"pvstatus": 1, "pv1watt": 1, "pv2watt": 0, "pvpowerin": 1,
+"pvpowerout": 1, "pvfrequentie": 4994, "pvgridvoltage": 2344,"pvenergytoday": 14, "pvenergytotal": 40471, "pv1voltage": 1806,                    "pv2voltage": 0, "pv1current": 0, "pv2current": 0, "pvtemperature": 241,"pvipmtemperature": 0}}
+
 ### Time:
-* Time jso message sent (GMT)
+* Time message data is created (from data record) or if not available when MQTT message is sent (Server GMT time).
 ### Device
 * Growatt inverter id 
+### Buffered
+* shows if value is from buffer (shine device will buffer data if no connection with growatt server) or actual 
 
 ### Values: 
 #### device
