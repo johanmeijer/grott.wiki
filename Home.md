@@ -2,7 +2,8 @@
 
 ### Grott: The Growatt inverter monitor
 
-## Version > 2.2.1  (Please use this branche. Will be promoted to master soon). 
+## New in version > 2.2.1  
+<br> (Please use this branche. Will be promoted to master soon). 
 ### automatic protocol detection and processing
 Limited .ini configuration needed (inverterid, encryption, offset and record layout is automaticially detected)
 ### Direct output to PVOutput.org (no mqtt processing needed). 
@@ -17,6 +18,8 @@ If date/time is available in the data (inserted by the inverter) this will be us
 If date/time is not available in the data record the server time will be used (as it was originally). 
 In the mqtt message the  key buffered is added (yes/no) which indicates that the message is from the buffer (past) or actual. 
 
+
+***
 
 ## Grott description
 
@@ -46,7 +49,8 @@ The new mode functionality can be enabled by:
 
 + mode = proxy in the conf.ini file
 + -m proxy parameter during startup
-Pro / Cons:
+
+#### Pro / Cons:
 
 sniff mode
 + Data will also be routed to the growatt server if Grott is not active
@@ -60,12 +64,18 @@ proxy mode:
 + Only Growatt IP records are being analysed and processed by Grott 
 + Less resource intensive 
 + No sudo rights needed
++ Blocking / Filtering of commands from the outside is possible 
 - If Grott is not running no data will be sent to the Growatt server
+<br>
 The program is written in python and can be started from the command line or linux services. In sniff mode it is necessary to run Grott with SUDO rights.
+<br>
+Docker images are also available to run Grott in a docker conatiner. See the wike page on docker for more information. 
 
-Copy grott.service in /etc/systemd/system directory for running grott as a deamon (see wiki how to use services)
+#### Grott asa service
+Copy grott.service in /etc/systemd/system directory for running grott as a deamon (see wiki how to use services for both Linux and Windows)
 
-Be aware the assumption is that Grott is installed in /home/pi/growatt. grott.service Needs to be modified if an other directory is used.
+Be aware the assumption is that Grott is installed in /home/pi/growatt. 
+<br> grott.service Needs to be modified if an other directory is used.
 
 The following modules are needed the use Grott:
 
@@ -75,13 +85,18 @@ The following modules are needed the use Grott:
 - grottdata.py
 - grottproxy.py
 - grottsniffer.py
+
+#### Compatibility
  
-The Grott monitor is tested on Raspian (Raspberry PI) and Ubuntu, with
+The Grott monitor is tested on Raspian (Raspberry PI), ubuntu and windows 10 (proxy only) , with
++ 1000-S (ShineWiFi)
 + 1500-S (ShineWiFi)
 + 3000-S  (Shinelan)
 + 2500-MTL-S (ShineWiFi)
 + 4200-MTL-S (Shinelan)
++ 5000TL-X (ShineWifi-X)
++ 3600TL-XE (ShineLink-X)
 
-Grott also runs on Windows 10 (in proxy mode only).
+Docker is tested with RPI(arm32), Ubuntu and Synology NAS 
 
 Version History: see Version_history.txt file.
