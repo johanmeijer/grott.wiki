@@ -2,6 +2,8 @@
 
 ### Grott: The Growatt inverter monitor
 
+***
+
 ## New in version > 2.2.1  
 <br> (Please use this branche. Will be promoted to master soon). 
 ### automatic protocol detection and processing
