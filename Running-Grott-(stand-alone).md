@@ -1,18 +1,21 @@
 To use the grott monitor it is necessary to reroute the data from the Growatt inverter to the Growatt internet server via a local Linux server (e.g. Raspberry PI) were grott is running. So the monitor can "sniffer" the IP packets that are sent to growatt. A description how to reroute data can be found at an other page in the wiki.  
 
-Grott is written in python (Python3) and use MQTT for sending out (json) messages. 
-To use MQTT python paho-mqtt (https://www.eclipse.org/paho/clients/python/docs/) is needed. Install this first: 
-- sudo pip3 install paho-mqtt  
-From 2.1.2 and direct send to pvoutput.org enabled 
-- sudo pip3 install requests
+Grott is written in python (Python3) and uses MQTT for sending out (json) messages. 
+
+<br>
+MQTT python paho-mqtt library (https://www.eclipse.org/paho/clients/python/docs/) and the requests library are needed to run Grott. 
+<br> 
+You have to install these first: 
+ 
+* sudo pip3 install paho-mqtt  
+* sudo pip3 install requests
 
 MQTT message are sent to a mqtt broker. I use mosquitto (https://mosquitto.org/) that is installed at the same Raspberry PI were Grott is running.  
 
 In my (raspberry pi) environment Grott is installed in the /home/pi/growatt directory. 
-Copy grott.py and grott.ini to this directory. 
+Copy grott*.py and grott.ini files into this directory. 
 
-Grott.ini needs to be modified to use it for your inverter. At least the inverterid needs to be specified. 
-For more detailed information on the parameters to be used in grott.ini see other page in the wiki: 
+Grott.ini needs to be modified to use it for your inverter. For more detailed information on the parameters to be used in grott.ini or startup see configuration page in the wiki: 
 
 Grott is using socket to sniffer the data. Root / sudo rights are needed to run Grott.py
 
