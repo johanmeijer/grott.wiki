@@ -10,4 +10,6 @@
 <br> This can be handy if you are testing and want to change the IP to server where grott is running. Advice is to use this setting only is special/testing situations
 
 ### Remark 
-The set time command from the Growatt server is always allowed (not blocked). This is used to set the time of the inverter and will be used in the data record. Grott wil use this Date/Time in mqtt json message or pvoutput message.     
+The set time command from the Growatt server is always allowed (not blocked). This is used to set the time of the inverter and will be used in the data record. Grott wil use this Date/Time in mqtt json message or pvoutput message. 
+
+!!!!! Be aware the the blocking definitions are result on reversed engineering of the protocol and might not be correct or complete!!!!!!!!    
