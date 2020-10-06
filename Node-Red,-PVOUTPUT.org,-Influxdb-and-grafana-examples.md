@@ -23,6 +23,6 @@ It is assumed that nodered and mqtt (Mosquitto) are running at the same device (
 Pictures of some nodered and grafana dashboards: 
 
 
-![Nodered dashboard](https://github.com/johanmeijer/grott/blob/master/wiki/noered-dashboard.png)
+![Nodered dashboard](https://github.com/johanmeijer/grott/blob/master/wiki/nodered-dashboard.png)
 ![Grafana dashboard](https://github.com/johanmeijer/grott/blob/master/wiki/Grafana%20dashboard.png)
 
