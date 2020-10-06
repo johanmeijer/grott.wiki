@@ -5,7 +5,6 @@
 ***
 
 ## New in version > 2.2.1  
-<br> (Please use this branche. Will be promoted to master soon). 
 ### automatic protocol detection and processing
 Limited .ini configuration needed (inverterid, encryption, offset and record layout is automaticially detected)
 ### Direct output to PVOutput.org (no mqtt processing needed). 
@@ -52,22 +51,22 @@ The new mode functionality can be enabled by:
 + mode = proxy in the conf.ini file
 + -m proxy parameter during startup
 
-#### Pro / Cons:
+#### Pro / Cons: 
 
-sniff mode
-+ Data will also be routed to the growatt server if Grott is not active
-- All TCP packages (also not growatt) need to be processed by Grott. 
-  This is more resource (processor) intesive and can have a negative impact on the device performance.
-- Configure IP forwarding can be complex if a lot of other network routing is configured (e.g. by Docker). 
-- Sudo rights necessary to allow network sniffering
-
-proxy mode: 
-+ Simple configuration 
-+ Only Growatt IP records are being analysed and processed by Grott 
-+ Less resource intensive 
-+ No sudo rights needed
-+ Blocking / Filtering of commands from the outside is possible 
-- If Grott is not running no data will be sent to the Growatt server
+    sniff mode
+    + Data will also be routed to the growatt server if Grott is not active
+    - All TCP packages (also not growatt) need to be processed by Grott. 
+      This is more resource (processor) intesive and can have a negative impact on the device performance.
+    - Configure IP forwarding can be complex if a lot of other network routing is configured (e.g. by Docker). 
+    - Sudo rights necessary to allow network sniffering
+    
+    proxy mode: 
+    + Simple configuration 
+    + Only Growatt IP records are being analysed and processed by Grott 
+    + Less resource intensive 
+    + No sudo rights needed
+    + Blocking / Filtering of commands from the outside is possible
+    - If Grott is not running no data will be sent to the Growatt server
 <br>
 The program is written in python and can be started from the command line or linux services. In sniff mode it is necessary to run Grott with SUDO rights.
 <br>
@@ -102,3 +101,4 @@ The Grott monitor is tested on Raspian (Raspberry PI), ubuntu and windows 10 (pr
 Docker is tested with RPI(arm32), Ubuntu and Synology NAS 
 
 #### Version History: see Version_history.txt file.
+#### Grott is a "hobby" project you can use it as it is (with the potential errors and imperfections). Remarks and requests for improvement are welcome.
