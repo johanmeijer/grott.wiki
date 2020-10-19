@@ -97,6 +97,7 @@ The Grott monitor is tested on Raspian (Raspberry PI), ubuntu and windows 10 (pr
 + 4200-MTL-S (Shinelan)
 + 5000TL-X (ShineWifi-X)
 + 3600TL-XE (ShineLink-X)
++ 3600TL-XE (ShineLan)
 
 Docker is tested with RPI(arm32), Ubuntu and Synology NAS 
 
