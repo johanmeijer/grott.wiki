@@ -16,7 +16,19 @@ The docker images created using the default values. This will be sufficient to r
 #### Simple docker startup with PVOuput.org send and command blocking enabled:
 ##### docker run -d --network=host --restart on-failure -e gnomqtt="True" -e gblockcmd="True" -e gpvoutput="True" -e gpvapikey="apikey" -e gpvsystemid="systemid" ledidobe/grott
 
-#### Docker documentation in /docker directory on github 
+#### Time Zones
+A docker container will use by default the GMT time. If Grott uses the server time (if no or no time or wrong time format is provided by the growatt inverter) it will sent the data records to MQTT and PVOutput with GMT as time reference. 
+<br>
+If you want to use a different time zone it can be specified by the standard docker timezone environmental: TZ. 
+You have to specify:
+* -e TZ=Your/timezone 
+<br>
+at the docker run command (or in the docker compose YAML file). 
+<br>
+<br>
+A list of time zones can be found at:  https://en.wikipedia.org/wiki/List_of_tz_database_time_zones 
+    
+#### Docker documentation in grott/docker directory on github: https://github.com/johanmeijer/grott/tree/master/docker
 * dockerfile: file used for creating the standard docker container 
 * dockerrpi: file used for creating the RPI ARMV32 docker container 
 * docker-compose.yml: example yaml file to be used with docker-compose (most important environment variables are defined)
