@@ -2,7 +2,7 @@ The "behaviour" of Grott can be specified at 3 places:
 
 1. At startup
 1. Via environmental variables (mostly used as Grott runs in a Docker container)
-1. In the configuration file (standard: grott.ini)
+1. In the configuration file (standard: **grott.ini**, example can be found at: https://github.com/johanmeijer/grott/tree/master/examples)
 <br>
 Startup commands parameters overides, environmentals and configuration file settings
 <br>
