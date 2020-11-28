@@ -18,4 +18,4 @@ For installation with 1 inverter both above described methods can be used
 <br> 
 **multiple shinewifi/shinelan inverters and multiple inverters via 1 shinelink are supported**
 
-## How to send to PVOutput.org using nodered is described in other wiki page. 
+### _How to send to PVOutput.org using nodered is described in other wiki page_ 
