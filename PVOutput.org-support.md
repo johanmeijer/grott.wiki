@@ -1,12 +1,12 @@
 ## In 2.1.2 output direct to PVOutput.org is introduced 
 
-### To enable this functionality in .ini (in [pvoutput] section:
+### To enable this functionality in .ini define in [pvoutput] section:
 * pvoutput=True (startup with -p, --pvoutput or define environmental: gpvoutput=True) 
 * apikey=yourapikey (define environmental: gpvapikey=yourapikey) 
 * systemid=yoursystemid (define environmental: gpvsystemid=yoursystemid) 
 
 ## > 2.2.6 multiple inverters in PVOutput.org are supported 
-### To enable this functionality in .ini (in [pvoutput] section:
+### To enable this functionality in .ini define in [pvoutput] section:
 * pvoutput=True (startup with -p, --pvoutput or define environmental: gpvoutput=True) 
 * apikey=yourapikey (define environmental: gpvapikey=yourapikey) 
 * systemidX=yoursystemidX (define environmental: gpvsystemidX=yoursystemidX), x = 1,2,3 etc  
