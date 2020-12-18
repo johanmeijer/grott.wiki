@@ -1,7 +1,11 @@
 ### Grott 2.3.0 supports direct output influxDB
 
-If weiting to influxdb is enable next to optional writing to MQTT and PVOUTPUT a record will be written to a influxdb (default: grottdb). 
+If writing to influxdb is enable next to optional writing to MQTT and PVOUTPUT a record will be written to a influxdb (default: grottdb). 
 For each inverter a separate measurement will be created with inverterid as name. 
+
+##### be aware you have to install influxdb in python first:
+
+    sudo pip3 install influxdb 
 
 #### parameters to enable output to influxdb (.ini)
 
