@@ -25,7 +25,7 @@ IMPORTANT! get the right string characters around the value_template. Its a doub
 ## Example 2 
 (contribute by Jeroen Bos, @jerommeke-bos) 
 
-In the grott examples/Home Assistent directory you can find the sensors yaml 
+In the grott examples/Home Assistent directory (https://github.com/johanmeijer/grott/tree/master/examples/Home%20Assistent) you can find the examples for the sensors yaml 
     
 These files will expose all the entities from Grott to HA, including some dummy sensors for the type of the inverter and the type and serial number of the datalogger (These should be set by hand):
 
