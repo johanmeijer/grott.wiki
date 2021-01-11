@@ -22,7 +22,7 @@ Mulitiple inverter (multiple system id's) support in PVOutput.org
 see: https://github.com/johanmeijer/grott/wiki/PVOutput.org-support 
 
 ## New in version 2.2.1  
-#### Aautomatic protocol detection and processing
+#### Automatic protocol detection and processing
 Limited .ini configuration needed (inverterid, encryption, offset and record layout is automaticially detected)
 #### Direct output to PVOutput.org (no mqtt processing needed). 
 Specify pvoutput = True and apikey and systemid in .ini file to enable it. 
