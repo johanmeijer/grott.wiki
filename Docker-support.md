@@ -1,6 +1,6 @@
 ### Grott 2.2.1. supports docker containers
 
-#### Grott images are available at docker hub: 
+#### Grott images are available at docker hub (https://hub.docker.com/u/ledidobe): 
 * ledidobe/grott (or ledidobe:grott:latest) for the standard build 
 * ledidobe/grottrpi (or ledidobe:grottrpi:latest) for the armv32 build (to support older Raspberry PI boards). 
 
