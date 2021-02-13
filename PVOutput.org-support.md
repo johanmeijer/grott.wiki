@@ -5,7 +5,7 @@
 * apikey=yourapikey 
 * systemid=yoursystemid 
 
-## > 2.2.6 multiple inverter (ssytem id) support in PVOutput.org
+## > 2.2.6 multiple inverter (sytem id) support in PVOutput.org
 ### To enable this functionality in .ini define in [pvoutput] section:
 * pvoutput=True 
 * apikey=yourapikey 
