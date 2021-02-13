@@ -6,20 +6,29 @@ The growatt inverter sends log data to the growatt website at the internet. At t
 
 **Grott** will monitor and process this data (containing information about performance and status of the inverter) and send this to: 
 
-* MQTT (default)
-* PVOutput.org
-* InfluxDB (V1 and V2) 
-* Using the extension functionality you can add your own processing and output functionality, 
+* MQTT (default) \
+https://github.com/johanmeijer/grott/wiki/MQTT
+* PVOutput.org \
+https://github.com/johanmeijer/grott/wiki/PVOutput.org-support
+* InfluxDB (V1 and V2) \
+https://github.com/johanmeijer/grott/wiki/InfluxDB-Support
+* Using the extension functionality you can add your own processing and output functionality \
+https://github.com/johanmeijer/grott/wiki/Extensions
  
 MQTT can be used to distribute the data to other applications like: NodeRed, Grafana (using InfluxDB), Home Assistant, OpenHab and Domoticz. Descriptions and examples are available in the Wiki 
 
-The program is written in python and runs under Linux, Windows and is available in a docker container on Docker Hub (see: https://github.com/johanmeijer/grott/wiki/Docker-support, containers available at:https://hub.docker.com/u/ledidobe).  
+The program is written in python and runs under Linux, Windows and is available in a docker container on Docker Hub. \
+For more information see: https://github.com/johanmeijer/grott/wiki/Docker-support) \
+Containers are available at: https://hub.docker.com/u/ledidobe).  
 
-Grott can be started from the command line or as a (linux or Windows ) service. 
+Grott can be started from the command line or as a service. \
+For linux: https://github.com/johanmeijer/grott/wiki/Grott-as-a-service-(Linux) \
+For windows: https://github.com/johanmeijer/grott/wiki/Grott-as-a-service-(Windows)
 
-To "see" the growatt data, the network traffic needs to be routed via the system Grott is running (see: https://github.com/johanmeijer/grott/wiki/Rerouting-Growatt-Wifi-TCPIP-data-via-your-Grott-Server).  
+To monitor the growatt data, the network traffic needs to be routed via the system Grott is running \
+(see: https://github.com/johanmeijer/grott/wiki/Rerouting-Growatt-Wifi-TCPIP-data-via-your-Grott-Server).  
 
-Please see this wiki for more information and installation details. A short first time installation description available at: https://github.com/johanmeijer/grott/wiki/@-First-time-installation 
+Please see this wiki for more information and installation details. A short first time installation description is available at: https://github.com/johanmeijer/grott/wiki/@-First-time-installation 
 
 #### Grott is a "hobby" project you can use it as it is (with the potential errors and imperfections). Remarks and requests for improvement are welcome. 
 
