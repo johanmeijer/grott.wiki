@@ -6,7 +6,7 @@ The growatt inverter sends log data to the growatt website at the internet. At t
 
 **Grott** will monitor and process this data (containing information about performance and status of the inverter) and send this to: 
 
-* MQTT
+* MQTT (default)
 * PVOutput.org
 * InfluxDB (V1 and V2) 
 * Using the extension functionality you can add your own processing and output functionality, 
