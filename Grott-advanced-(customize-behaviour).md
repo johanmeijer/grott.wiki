@@ -11,13 +11,14 @@ A short explanation of a keyword / value definitions:
 
     "totworktime" : {"value" :198, "length" : 4, "type" : "num", "divide" : 7200}
 
-This means that the total active value named: totworktime can be found at position 198 of the growatt data record; the length is 4; It is a numeric value and in this case the value is divided by 7200 to show active hours in the Verbose output (from 0.5 sec in hours).  \
+This means that the total active value named: totworktime can be found at position 198 of the growatt data record; the length is 4; It is a numeric value and in this case the value is divided by 7200 to show active hours in the Verbose output (from 0.5 sec in hours). 
 
 Changing this in totuptime in minutes: 
 
     "totuptime" : {"value" :198, "length" : 4, "type" : "num", "divide" : 120}
 
-**Be aware:** the JSON message will always contain the original value (divide is not being used by generating the JSON message)
+**Be aware:** the JSON message will always contain the original value (divide is not being used by generating the JSON message) \
+Keywords decrypt, pvserial and date can not be renamed. Decrypt will define if a record has to be decrypted or not (only t02xxxxx records are not encrypted). 
 
 ### Change command blocking (blockcmd=True)
 * In basis all records are blocked. A whitelist is created to allow the normal data and communication records (Data, Ping, Announce, Identify etc). 
