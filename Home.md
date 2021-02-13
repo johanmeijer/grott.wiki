@@ -36,7 +36,7 @@ Please see this wiki for more information and installation details. A short firs
 #### Grott is a "hobby" project you can use it as it is (with the potential errors and imperfections). Remarks and requests for improvement are welcome. 
 
 # Version History 
-## New in Version 2.5.0  
+## New in Version 2.5.x  
 Improved dynamic data processing  and dynamic generation of output allowing: 
 * add new output (values) without changing code (using external layout definitions)
 * rename keywords in MQTT JSON message and influxDB to own naming convention 
