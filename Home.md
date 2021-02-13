@@ -28,6 +28,9 @@ For windows: https://github.com/johanmeijer/grott/wiki/Grott-as-a-service-(Windo
 To monitor the growatt data, the network traffic needs to be routed via the system Grott is running \
 (see: https://github.com/johanmeijer/grott/wiki/Rerouting-Growatt-Wifi-TCPIP-data-via-your-Grott-Server).  
 
+Command Blocking / Filtering protects the inverter from being controlled (hacked) from outside while data exchange with server.growatt.com for reporting is still active.  /
+For more information see: https://github.com/johanmeijer/grott/wiki/Command-blocking-(Protect-your-inverter)
+
 Please see this wiki for more information and installation details. A short first time installation description is available at: https://github.com/johanmeijer/grott/wiki/@-First-time-installation 
 
 #### Grott is a "hobby" project you can use it as it is (with the potential errors and imperfections). Remarks and requests for improvement are welcome. 
@@ -67,7 +70,6 @@ Limited .ini configuration needed (inverterid, encryption, offset and record lay
 Specify pvoutput = True and apikey and systemid in .ini file to enable it. 
 #### Docker support 
 2 docker containers are created ledidobe/grottrpi (specific old RPI with ARM32) and ledidobe/grott (generic one, tested on synology NAS and Ubuntu). See https://hub.docker.com/search?q=ledidobe&type=image. 
-See issue 4 and 15 on how to use it (wiki will be updated soon)
 #### Command Blocking / Filtering
 with blockcmd = True specified in .ini (configure/reboot) commands from outside to the inverter are blocked. This protects the inverter from beeing controlled from the outside while data exchange with server.growatt.com for reporting is still active.  
 #### Use date/time from data record
