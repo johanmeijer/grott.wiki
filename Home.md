@@ -2,26 +2,56 @@
 
 ### Grott: The Growatt inverter monitor
 
-***
-## Be aware: the default grott.ini moved to examples directory 
-This file is deleted from the grott default directory to simply github installation (not overwrite your settings). 
-It is advised to copy this file into the Grott default directory (and customise it) during first time installation
+The growatt inverter sends log data to the growatt website at the internet. At this website (or with the mobile app) you can see detailed information on how the inverter is performing. 
+
+**Grott** will monitor and process this data (containing information about performance and status of the inverter) and send this to: 
+
+* MQTT
+* PVOutput.org
+* InfluxDB (V1 and V2) 
+* Using the extension functionality you can add your own processing and output functionality, 
+ 
+MQTT can be used to distribute the data to other applications like: NodeRed, Grafana (using InfluxDB), Home Assistant, OpenHab and Domoticz. Descriptions and examples are available in the Wiki 
+
+The program is written in python and runs under Linux, Windows and is available in a docker container on Docker Hub (see: https://github.com/johanmeijer/grott/wiki/Docker-support, containers available at:https://hub.docker.com/u/ledidobe).  
+
+Grott can be started from the command line or as a (linux or Windows ) service. 
+
+To "see" the growatt data, the network traffic needs to be routed via the system Grott is running (see: https://github.com/johanmeijer/grott/wiki/Rerouting-Growatt-Wifi-TCPIP-data-via-your-Grott-Server).  
+
+Please see this wiki for more information and installation details. A short first time installation description available at: https://github.com/johanmeijer/grott/wiki/@-First-time-installation 
+
+#### Grott is a "hobby" project you can use it as it is (with the potential errors and imperfections). Remarks and requests for improvement are welcome. 
+
+# Version History 
+## New in Version 2.5.0  
+Improved dynamic data processing  and dynamic generation of output allowing: 
+* add new output (values) without changing code (using external layout definitions)
+* rename keywords in MQTT JSON message and influxDB to own naming convention 
+* format the verbose output values
+
+see: https://github.com/johanmeijer/grott/wiki/Grott-advanced-(customize-behaviour)   
+<br> 
+Added new outout values to mqtt and influxDB to support 3 phase grid connection (actual information on voltage, current and power delivered), total active worktime (in 0.5 S) and energy generation per PV string (day and total)
 ## New in Version 2.4.0  
 Introduce possibility to add extensions for additional (personalized) processing. 
 <br> 
 see: https://github.com/johanmeijer/grott/wiki/Extensions
 
 ## New in Version 2.3.1  
-Direct output to inlfuxdb  (v1 and v2)
+Direct output to inlfuxdb (v1 and v2)   
 <br> 
 see: https://github.com/johanmeijer/grott/wiki/InfluxDB-Support
-
 ## New in Version 2.2.6  
 Mulitiple inverter (multiple system id's) support in PVOutput.org 
 <br> 
 see: https://github.com/johanmeijer/grott/wiki/PVOutput.org-support 
 
-## New in version 2.2.1  
+#### Be aware: Wiith this release the default grott.ini moved to examples directory 
+This file is deleted from the grott default directory to simply github installation (not overwrite your settings). 
+It is advised to copy this file into the Grott default directory (and customise it) during first time installation 
+
+## New in Version 2.2.1  
 #### Automatic protocol detection and processing
 Limited .ini configuration needed (inverterid, encryption, offset and record layout is automaticially detected)
 #### Direct output to PVOutput.org (no mqtt processing needed). 
@@ -36,39 +66,18 @@ If date/time is available in the data (inserted by the inverter) this will be us
 If date/time is not available in the data record the server time will be used (as it was originally). 
 In the mqtt message the  key buffered is added (yes/no) which indicates that the message is from the buffer (past) or actual. 
 
+## Version 2: Introduction of 2 modes support: sniff and proxy. 
 
-***
+In sniff mode (default and compatable with older Grott versions) IP sniffering technology is used (based on: https://github.com/buckyroberts/Python-Packet-Sniffer). In this mode the data needs to be "re-routed" using linux IP forwarding on the device Grott is running. In this mode Grott "sees" every IP package and when a Growatt TCP packages passes it will be processed and a MQTT will be sent if inverter status information is detected. 
 
-## Grott description
+With the proxy mode Grott is listening on a IP port (default 5279), processes the data (sent MQTT message) and routes the original packet to the growatt website. 
 
-The growatt inverter with Shine wifi adapter sends log data to the growatt website at the internet. At this website you can see detailed information on how the inverter is performing.
+The proxy mode functionality can be enabled by: 
 
-I was looking for a way to intercept this information and use it within my home domotica environment.
+- mode = proxy in the conf.ini file 
+- m proxy parameter during startup
 
-Searching at the internet I find some sites where people managed to intercept the data and send this information to the pvoutput website. See:
-
-https://github.com/sciurius/Growatt-WiFi-Tools
-
-http://123zonne-energie.ning.com/profiles/blogs/growatt-wifi-module-via-raspberry-pi-automatische-upload-naar (link not available anymore)
-
-Inspired by this solutions, I decided that I want a more generic solution. So I used the ideas and created an own solution based on routing the data via a Raspberry Pi (or any other Linux device) and process the Growatt log data with a python program that sends a JSON message with status information to a MQTT broker (eg MOSQUITTO).
-
-MQTT can be used to distribute the data to the applications who need it (eg node red, home assistant, domoticz).
-
-I use node red to consume the MQTT data, create dashboards and sent it to other receivers like PVoutput or Domoticz. Node red can also enable the use of other tooling like influxDB/Grafana to capature and analyse the data.
-
-Grott (version 2+) has to modes: sniff and proxy.
-
-In sniff mode (default and compatable with older Grott versions) IP sniffering technology is used (based on: https://github.com/buckyroberts/Python-Packet-Sniffer). In this mode the data needs to be "re-routed" using linux IP forwarding on the device Grott is running. In this mode Grott "sees" every IP package and when a Growatt TCP packages passes it will be processed and a MQTT will be sent if inverter status information is detected.
-
-With the new proxy mode Grott is listening on a IP port (default 5279), processes the data (sent MQTT message) and routes the original packet to the growatt website.
-
-The new mode functionality can be enabled by:
-
-+ mode = proxy in the conf.ini file
-+ -m proxy parameter during startup
-
-#### Pro / Cons: 
+Pro / Cons: 
 
     sniff mode
     + Data will also be routed to the growatt server if Grott is not active
@@ -84,39 +93,33 @@ The new mode functionality can be enabled by:
     + No sudo rights needed
     + Blocking / Filtering of commands from the outside is possible
     - If Grott is not running no data will be sent to the Growatt server
+
+The advise is to use the proxy mode. This mode is strategic and will be used for enhanced features like automatic protocol detection and command blocking filtering.  
 <br>
-The program is written in python and can be started from the command line or linux services. In sniff mode it is necessary to run Grott with SUDO rights.
+Sniff mode is not supported under Windows
 <br>
-Docker images are also available to run Grott in a docker conatiner. See the wike page on docker for more information. 
+In sniff mode it is necessary to run Grott with SUDO rights. 
 
-#### Grott asa service
-Copy grott.service in /etc/systemd/system directory for running grott as a deamon (see wiki how to use services for both Linux and Windows)
+#### For more Version History: see Version_history.txt file.  
+*** 
 
-Be aware the assumption is that Grott is installed in /home/pi/growatt. 
-<br> grott.service Needs to be modified if an other directory is used.
-
+## Minimal installation 
 The following modules are needed the use Grott:
-
 - grott.py
-- grott.ini
+- grott.ini (available in examples direcory) 
 - grottconf.py
 - grottdata.py
 - grottproxy.py
 - grottsniffer.py
 
-#### Compatibility
- 
-The Grott monitor is tested on Raspian (Raspberry PI), ubuntu and windows 10 (proxy only) , with
-+ 1000-S (ShineWiFi)
+### The Grott monitor is tested on Raspian (Raspberry PI),Ubuntu and windows 10 (proxy only), with
 + 1500-S (ShineWiFi)
 + 3000-S  (Shinelan)
 + 2500-MTL-S (ShineWiFi)
 + 4200-MTL-S (Shinelan)
-+ 5000TL-X (ShineWifi-X)
++ 5000TL-X   (ShineWifi-X)
 + 3600TL-XE (ShineLink-X)
 + 3600TL-XE (ShineLan)
 
-Docker is tested with RPI(arm32), Ubuntu and Synology NAS 
+## The Docker images are tested RPI(arm32), Ubuntu and Synology NAS
 
-#### Version History: see Version_history.txt file.
-#### Grott is a "hobby" project you can use it as it is (with the potential errors and imperfections). Remarks and requests for improvement are welcome.
