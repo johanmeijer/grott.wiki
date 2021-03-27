@@ -1,8 +1,8 @@
-### Grott 2.2.1. supports docker containers
+### Grott supports docker containers
 
 #### Grott images are available at docker hub (https://hub.docker.com/u/ledidobe): 
 * ledidobe/grott (or ledidobe:grott:latest) for the standard build 
-* ledidobe/grottrpi (or ledidobe:grottrpi:latest) for the armv32 build (to support older Raspberry PI boards). 
+* ledidobe/grottrpi (or ledidobe:grottrpi:latest) for the armv32 build (to support Raspberry PI boards). 
 
 #### Environmentals are important!!!!
 The docker images created using the default values. This will be sufficient to run grott only the MQTT ip address needs to be  specified at container startup
