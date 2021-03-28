@@ -39,6 +39,7 @@ Add compat = True, valueoffset = 26 to support this change if automatic protocol
 
 
 ### Settings explained in detail:
+
 | Start-up          | Config file (.ini)                | Environmental Variable               | Description                                                                                                                                                            |
 |:-------------------|:-----------------------------------|:--------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | [**Startup only ]**   |                                   |                                      |                                                                                                                                                                        |
@@ -83,7 +84,6 @@ Add compat = True, valueoffset = 26 to support this change if automatic protocol
 |                   | extname = ext_name                | gextname = ext_name                  | extension name                                                                                                                                                         |
 |                   | extvar = {"var1": "value"}        | gextvar = {"var1": "value"}          | define variables to be used in the extension                                                                                                                           |
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|
-
 
 
 
