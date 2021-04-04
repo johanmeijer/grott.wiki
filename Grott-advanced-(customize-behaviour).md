@@ -17,6 +17,12 @@ Changing this in totuptime in minutes:
 
     "totuptime" : {"value" :198, "length" : 4, "type" : "num", "divide" : 120}
 
+**"type" can be:** 
+
+    num  (positive number)
+    numx (positive and negative number)
+    text (Text string)
+
 **Be aware:** the JSON message will always contain the original value (divide is not being used by generating the JSON message) \
 Keywords decrypt, pvserial and date can not be renamed. Decrypt will define if a record has to be decrypted or not (only t02xxxxx records are not encrypted). 
 
