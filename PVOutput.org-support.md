@@ -9,6 +9,8 @@
 ### To enable this functionality in .ini define in [pvoutput] section:
 * pvoutput=True 
 * apikey=yourapikey 
+* pvinverters = Y <br>
+(Y = total #inverters)
 * systemidX=yoursystemidX <br> 
 (X = 1,2,3 etc)  
 * inverteridX=inverteridX <br> 
