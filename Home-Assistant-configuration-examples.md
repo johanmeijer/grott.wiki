@@ -48,3 +48,13 @@ The only thing that has to be done in HA is:
 For more information, see: https://www.home-assistant.io/docs/configuration/splitting_configuration/
 
 All has been tested with the latest docker version of Grott , a MIN 4200TL-XE inverter and ShineLink X datalogger.
+
+### Additional remark: 
+If you want to use the data in the energy dashboard they need a "last reset" attribute. So I added this to my configuration file so the total and day value get a last reset date:
+
+    homeassistant:
+      customize_glob:
+        sensor.growatt_*_energy*:
+          last_reset: '1970-01-01T00:00:00+00:00'
+          device_class: energy
+          state_class: measurement
