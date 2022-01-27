@@ -2,7 +2,29 @@
 
 With this you can add your own data processing to Grott.
 
-I created an example extension that writes(HTTP put) the Grott data (in a JSON message) to a http server.
+At this moment there are 2 extension example available: 
+
+#### grotcsv.py (author @pierstitus)
+CSV export extension. 
+
+One CSV file per day is saved.
+
+Add in the grott ini:
+
+    [extension]
+    extension = True 
+    extname = grottext
+    extvar = {""outpath": "<path to your CSV files>", "csvheader": "<your csv header>"}
+
+extvar configuration:
+
+"outpath": path where to save CSV files, default: "/home/pi/grottlog"
+
+"csvheader": comma separated string with fields to store, defaults to all available fields
+
+
+#### grottext.py 
+This extension writes(HTTP put) the Grott data (in a JSON message) to a http server.
 
 At this moment Grott 2.4.0 can be found in the 2.4 branche.
 
@@ -16,6 +38,9 @@ Add in the grott ini:
     extension = True 
     extname = grottext
     extvar = {"ip": "<your server url>", "port": "<your server port>"}
+
+
+### Creating your own extension: 
 
 In the extension the following data is available:
 
