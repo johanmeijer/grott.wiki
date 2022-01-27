@@ -14,7 +14,7 @@ Add in the grott ini:
     [extension]
     extension = True 
     extname = grotcsv
-    extvar = {""outpath": "<path to your CSV files>", "csvheader": "<your csv header>"}
+    extvar = {"outpath": "<path to your CSV files>", "csvheader": "<your csv header>"}
 
 extvar configuration:
 
