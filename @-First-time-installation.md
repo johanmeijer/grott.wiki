@@ -4,8 +4,8 @@
 1. Download Python3: https://www.python.org/downloads/windows/ (It is tested with 3.7, 2.x will not work)
 3. Install necessary python packages
 * Assumption: PIP3 (Python installation manager) is installed with python otherwise install PIP3
-* pip3 install paho-mqtt
-* pip3 install requests
+* sudo pip3 install paho-mqtt
+* sudo pip3 install requests
 4. Copy grott.ini from the examples libraries and customise it:
 * By default grott will write standard messages to MQTT on the same system it is running (localhost)
 ##### this can be changed in the MQTT section of .ini
