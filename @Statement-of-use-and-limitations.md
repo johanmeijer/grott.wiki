@@ -9,4 +9,4 @@ as long as i will enjoy it  I will improve Grott
 ### Remarks and requests for improvement are welcome.
 Proposed changes will be followed, evaluated and implemented when brings added value, contributes to and is inline with the design and future plans.  
 
-### Grott processing and behaviour is a result of reversed engineering and might not be correct or complete!!!!!!!!
+### Grott processing and behaviour is a result of reversed engineering and might not be correct or complete!
