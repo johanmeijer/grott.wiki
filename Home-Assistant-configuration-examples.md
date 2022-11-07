@@ -1,6 +1,8 @@
-### Below 2 examples on how Grott can be integrated with Home Assistent
+## Below 2 examples on how Grott can be integrated with Home Assistent
 
-Next to this it also possible to run Grott as a home-assistent add-on. How this can be done is described in: https://github.com/wjansenw/home-assistant-add-on. \
+### Be aware at this moment HA integration seems to change a lot. Read issue/discussions about the latest status and updates. 
+### See also the examples/Home Assistent directory for actual examples and grott/extensions. 
+
 More generic information on home-assistent add-ons can be found at: https://developers.home-assistant.io/docs/add-ons/tutorial
 
 
