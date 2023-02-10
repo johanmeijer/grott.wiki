@@ -10,7 +10,7 @@ In proxy mode Grott will forward the data to the Growatt server. In sniff mode y
 ***
 
 ### Set server IP via dialogue
-Via the menu on the Growatt server the traget IP address can be set: 
+Via the menu on the Growatt server the target IP address can be set: 
 ![Growatt server menu](https://github.com/johanmeijer/grott/blob/master/wiki/growatt_menu.png)
 
 ##### Key is growatt+date e.g.: growatt20200702 (formaly datalog+date)
