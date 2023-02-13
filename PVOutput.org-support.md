@@ -5,8 +5,7 @@
 * apikey=yourapikey 
 * systemid=yoursystemid 
 
-# Multiple inverter (sytemid) support 
-### To enable this functionality in .ini define in [pvoutput] section:
+### For Multiple inverter (sytemid) support add this in [pvoutput] section of grott.ini:
 * pvoutput=True 
 * apikey=yourapikey
 * pvinverters = <amount of inverters <br>
