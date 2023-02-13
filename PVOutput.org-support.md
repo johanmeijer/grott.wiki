@@ -1,30 +1,28 @@
-## In 2.1.2 output direct to PVOutput.org is introduced 
+## Write output direct to PVOutput.org
 
 ### To enable this functionality in .ini define in [pvoutput] section:
 * pvoutput=True 
 * apikey=yourapikey 
 * systemid=yoursystemid 
 
-## > 2.2.6 multiple inverter (sytem id) support in PVOutput.org
+# Multiple inverter (sytemid) support 
 ### To enable this functionality in .ini define in [pvoutput] section:
 * pvoutput=True 
-* apikey=yourapikey 
-* pvinverters = Y <br>
-(Y = total #inverters)
-* systemidX=yoursystemidX <br> 
-(X = 1,2,3 etc)  
-* inverteridX=inverteridX <br> 
-(X = 1,2,3 etc)   
-* systemidX+1=yoursystemidX+1 <br> 
-(X+1 = 2,3,4 etc)   
-* inverteridX+1=inverteridX+1 <br> 
-(X+1 = 2,3,4 etc)
+* apikey=yourapikey
+* pvinverters = <amount of inverters <br>
+* systemid1=<PVOoutput systemid for inverter 1> <br> 
+* inverterid1=<pvserial voor inverter1> <br> 
+* systemid2=<PVOoutput systemid for inverter 2> <br> 
+* inverterid2=<pvserial voor inverter2> <br> 
+* etc 
 
-**multiple shinewifi/shinelan inverters and multiple inverters via 1 shinelink are supported**
-#### Remarks
-For all above parameters an environmental variable can be defined starting with gpv...... (e.g. gpvoutput=True, gpvapikey=yourapikey,  gpvsystemid=yoursystemid) <br>
+**multiple inverters with own shinewifi/shinelan datalogger and/or multiple inverters via 1 shinelink are supported**
+
 **Environmental variables can be used to enable PVOutput.org support with Grott docker container**
+<br> 
+For all above parameters an environmental variable can be defined starting with gpv...... (e.g. gpvoutput=True, gpvapikey=yourapikey,  gpvsystemid=yoursystemid) <br>
 
+#### Remarks
 For installation with 1 inverter both above described methods can be used
 <br> 
 
