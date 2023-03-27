@@ -33,7 +33,7 @@ For more information see: https://github.com/johanmeijer/grott/wiki/Command-bloc
 
 Please see this wiki for more information and installation details. A short first time installation description is available at: https://github.com/johanmeijer/grott/wiki/@-First-time-installation 
 
-#### Grott is a "hobby" project you can use it as it is (with the potential errors and imperfections). Remarks and requests for improvement are welcome. 
+#### Grott is a "hobby" project you can use it privately as it is (with the potential errors and imperfections). Remarks and requests for improvement are welcome. 
 
 # Version History 
 ## New in Version 2.5.x  
