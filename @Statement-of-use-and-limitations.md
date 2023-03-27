@@ -1,4 +1,4 @@
-### Grott is a "hobby" project you can use it as it is (with the potential errors and imperfections). 
+### Grott is a "hobby" project you can use it privately as it is (with the potential errors and imperfections). 
 
 The idea of Grott is that I can improve my skills (python, mqtt, influxdb grafana, nodered, docker etc) while "playing" around and bring value to the community. 
 This sometimes does not give to most optimal coding but Grott is there for a couple of years and is being used by a lot of people around the world. So I think it works and fulfill somehow a need. 
