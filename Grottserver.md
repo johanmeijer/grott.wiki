@@ -2,9 +2,16 @@ Grottserver is emulating the Growatt server so you do not need a connection with
 
 Grottserver provides also an API interface to read and write Inverter and Datalogger registers.  
 
-
-
 The server is listing to 2 ports:  5782 for API commands (and a simple browser interface) and 5781 for emulating the growatt server. 
+
+In schematics: 
+
+![image](https://github.com/johanmeijer/grott/assets/16508298/de680caa-bc9c-44e0-8b6d-2ccceab55beb)
+
+
+The Grott docker container image  only contains the Grott proxy. 
+
+The Grottserver docker container image runs both Grott and Grottserver (but as shown in the picture with one communication flow). 
 
 ### grottserver use
 
@@ -27,7 +34,7 @@ grottserver will start to listen at the server ip address and port 5781 for data
     sudo service grott restart
 
 #### Docker support
-There is also a Grottserver docker image available (ledidobe/grottserver). This image contains the Grott proxy and Grottserver and can work as a standalone solution.   
+There is a Grottserver docker image available (ledidobe/grottserver). This image contains the Grott proxy and Grottserver and can work as a standalone solution.   
 
 For more information see: 
 https://hub.docker.com/repository/docker/ledidobe/grottserver/general
