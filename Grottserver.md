@@ -70,11 +70,11 @@ https://hub.docker.com/repository/docker/ledidobe/grottserver/general
     - "value" in decimal (standard) or hex (format = hex), text (format = text)   
 
 #### special commands
-     get <your ip>:5782/datalogger?command=regall
+     get <your ip>:5782/datalogger?command=regall&datalogger=<your datalogger>
      - shows all datalogger register information being read by the api command or published by datalogger 
      - initial time information is sent to early (before grottserver sets time command) and not accurate
 
-     get <your ip>:5782/inverter?command=regall
+     get <your ip>:5782/inverter?command=regall&inverter=<your inverter>
      - shows all inverter register information being read by the api command 
    
 #### considerations 
