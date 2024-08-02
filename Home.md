@@ -1,7 +1,7 @@
 ## Welcome to the Grott wiki!
 
 ### Grott: The Growatt inverter monitor
-#### Before using grott please read disclaimer (see: https://github.com/johanmeijer/grott/wiki/@disclaimer,-statement-of-use-and-limitations)
+#### Before using grott please read disclaimer https://github.com/johanmeijer/grott/wiki/@disclaimer,-statement-of-use-and-limitations
 
 The growatt inverter sends log data to the growatt website at the internet. At this website (or with the mobile app) you can see detailed information on how the inverter is performing. 
 
